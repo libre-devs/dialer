@@ -28,8 +28,8 @@
         tools:node="remove" />
 
     <queries>
-        <package android:name="org.fossify.contacts.debug" />
-        <package android:name="org.fossify.contacts" />
+        <package android:name="org.libre.contacts.debug" />
+        <package android:name="org.libre.contacts" />
 
         <!-- Required for loading contact accounts -->
         <intent>
@@ -97,7 +97,7 @@
             android:configChanges="orientation"
             android:exported="false"
             android:label="@string/conference"
-            android:parentActivityName="org.fossify.phone.activities.CallActivity" />
+            android:parentActivityName="org.libre.phone.activities.CallActivity" />
 
         <activity
             android:name=".activities.SettingsActivity"
@@ -113,7 +113,7 @@
         </activity>
 
         <activity
-            android:name="org.fossify.phone.activities.CallActivity"
+            android:name="org.libre.phone.activities.CallActivity"
             android:excludeFromRecents="true"
             android:exported="false"
             android:label="@string/ongoing_call"
